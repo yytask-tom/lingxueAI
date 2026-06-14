@@ -1,0 +1,8 @@
+{
+  "name": "lingxueAI",
+  "description": "精准学习生态系统：包含多科目在线练习、模拟测试、学情评分与中考预测、提分趋势雷达图，以及题库与角色权限分配的管理后台综合学习平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
